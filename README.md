@@ -1,2 +1,2 @@
-# watzid.github.io
-watzid
+# waynation.github.io
+waynation
